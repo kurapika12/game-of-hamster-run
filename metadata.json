@@ -1,0 +1,7 @@
+{
+  "name": "Game of Hamster Run",
+  "description": "An infinite 3D runner game where you control a cute hamster using hand gestures or mouse.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
